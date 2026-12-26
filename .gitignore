@@ -1,0 +1,21 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+cache/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# cloned third-party benchmarks (setup.sh)
+external/
+
+# new run outputs (the published results are under results/<study>/)
+results/injecagent/
+results/logs/
+results/report/
+results/ablation/
+results/l1_deepset/
+results/report_last.log
+mlrs_results.zip
